@@ -1,0 +1,31 @@
+# R artifacts
+.RData
+.Rhistory
+Rplots.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env/
+env/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.mex*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.log

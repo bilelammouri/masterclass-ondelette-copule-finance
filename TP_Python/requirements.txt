@@ -1,0 +1,36 @@
+# ============================================================
+# requirements.txt — Toutes les dépendances Python nécessaires
+# Installation : pip install -r requirements.txt
+# ============================================================
+
+# --- Données financières gratuites ---
+yfinance>=0.2.38           # Yahoo Finance (S&P, CAC, Gold, Oil, BTC)
+pandas-datareader>=0.10.0  # FRED, Stooq (taux, macroéco)
+requests>=2.31.0           # HTTP fallback
+
+# --- Calcul scientifique ---
+numpy>=1.24.0
+scipy>=1.11.0              # Statistiques, KDE, copules paramétriques
+pandas>=2.0.0
+
+# --- Ondelettes ---
+PyWavelets>=1.4.1          # DWT, MODWT, toutes familles (db4, Haar, sym8...)
+
+# --- Copules ---
+# Option A (recommandée) — copules légères sans compilation C
+statsmodels>=0.14.0        # GARCH via arch, tests stat
+
+# Option B — lib copules avancées (peut nécessiter compilation)
+# copulae>=0.7.9           # décommenter si disponible
+pyvinecopulib>=0.6.0       # Vine Copulas (TP5)
+
+# --- Deep Learning ---
+tensorflow>=2.14.0         # LSTM (TP5)
+
+# --- Visualisation ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.18.0             # Graphiques interactifs (optionnel)
+
+# --- Modèles financiers avancés ---
+arch>=6.3.0                # GARCH, EGARCH, estimation marginales
